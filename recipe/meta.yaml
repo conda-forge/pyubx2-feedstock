@@ -1,5 +1,5 @@
 {% set name = "pyubx2" %}
-{% set version = "1.4.2" %}
+{% set version = "1.4.3" %}
 
 package:
   name: {{ name|lower }}
@@ -7,7 +7,7 @@ package:
 
 source:
   url: https://pypi.org/packages/source/{{ name[0] }}/{{ name }}/pyubx2-{{ version }}.tar.gz
-  sha256: 487391295db44f2171136bc1a0428adb3a1761448632da91cdef27b9a6df95d7
+  sha256: ed9cdf4866818f31e0d08aa5e5a3fa190523e51d7952742422fd835c821cba51
 build:
   noarch: python
   script: {{ PYTHON }} -m pip install . -vv
@@ -21,8 +21,8 @@ requirements:
     - pip >=25.1
   run:
     - python >={{ python_min }}
-    - pynmeagps >=1.2.0
-    - pyrtcm >=1.2.2
+    - pynmeagps >=1.2.1
+    - pyrtcm >=1.2.4
 
 test:
   imports:
